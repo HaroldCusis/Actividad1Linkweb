@@ -35,14 +35,14 @@ body {
     text-decoration: none;
     margin-right: 1rem;
     font-weight: bold;
-    border: none; /* Eliminar borde */
+    border: none; 
 }
 
 .navbar a:hover {
     text-decoration: underline;
 }
 
-/* Menú desplegable */
+
 /* Menú desplegable */
 .dropdown {
     position: relative;
@@ -69,7 +69,8 @@ body {
 }
 
 .dropdown-content a:hover {
-    background-color: #f1f1f1;
+    background-color: #333; 
+    color: #f1f1f1; 
 }
 
 .dropdown:hover .dropdown-content {
@@ -135,12 +136,12 @@ body {
 }
 /* ===== Estilo unificado para imágenes en todas las tarjetas ===== */
 .card img {
-    width: 200px;           /* Tamaño reducido */
-    height: auto;           /* Mantener proporción */
-    border-radius: 15px;    /* Bordes redondeados */
-    float: left;            /* Texto fluye a la derecha */
-    margin: 0 15px 15px 0;  /* Espaciado */
-    box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Sombra */
+    width: 200px;           
+    height: auto;           
+    border-radius: 15px;    
+    float: left;            
+    margin: 0 15px 15px 0;  
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); 
     
 
 
@@ -158,7 +159,7 @@ h2{
     padding: 1.5rem;
     box-shadow: 0 4px 6px rgba(0,0,0,0.2);
     transition: transform 0.2s ease, background 0.3s ease;
-    overflow: hidden; /* Evita que la imagen sobresalga */
+    overflow: hidden; 
     text-align: justify;
 }
 
@@ -184,7 +185,7 @@ h2{
 }
 
 .texto-expandido {
-    max-height: 500px; /* altura cuando se expande */
+    max-height: 500px; 
 }
 
 /* ===== Botón "Ver más" ===== */
